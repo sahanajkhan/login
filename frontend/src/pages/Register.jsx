@@ -119,10 +119,8 @@ export default function Register({ setToken }) {
           </button>
         </form>
         
-        <div style={{ display: 'flex', alignItems: 'center', margin: '1.5rem 0' }}>
-          <div style={{ flex: 1, height: '1px', background: 'var(--card-border)' }}></div>
-          <span style={{ padding: '0 1rem', color: 'var(--text-muted)', fontSize: '0.875rem' }}>OR</span>
-          <div style={{ flex: 1, height: '1px', background: 'var(--card-border)' }}></div>
+        <div className="divider">
+          <span>OR</span>
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'center' }}>
@@ -134,7 +132,7 @@ export default function Register({ setToken }) {
           />
         </div>
         
-        <div style={{ marginTop: '1.5rem', textAlign: 'center', fontSize: '0.875rem' }}>
+        <div className="auth-footer">
           Already have an account? <Link to="/login">Sign in</Link>
         </div>
       </div>
