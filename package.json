@@ -1,0 +1,8 @@
+{
+  "name": "fullstack-root",
+  "version": "1.0.0",
+  "description": "Root package to manage frontend and backend automatically",
+  "scripts": {
+    "dev": "start cmd /k \"cd backend && npm install && npm run dev\" && start cmd /k \"cd frontend && npm install && npm run dev\""
+  }
+}
